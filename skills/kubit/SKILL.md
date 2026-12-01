@@ -34,7 +34,7 @@ discovery index.
 | the code change or commit behind a regression                    | /kubit-blame                |
 | check for or install a plugin update                             | /kubit-update               |
 | what a field means, or which field holds a value                 | `explain_field`: ask in your own words after /kubit-connect |
-| make a Kubit dashboard from reports already built                | `import_dashboard`: ask in your own words after /kubit-connect |
+| make a Kubit dashboard from reports already built; add a report to, remove one from or rename a Kubit dashboard | `dashboard`: ask in your own words after /kubit-connect |
 | what Kubit can do, which skill to use, file a support request    | /kubit-help                 |
 | why did a metric change / what regressed after an event          | Investigation chain (below) |
 

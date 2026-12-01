@@ -6,6 +6,12 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+### Changed
+
+- The Kubit MCP tool `import_dashboard` is now `dashboard`. Asking to add a
+  report to a Kubit dashboard, remove one from it or rename it changes that
+  dashboard instead of making a new one.
+
 ## [0.2.0] - 2026-11-24
 
 ### Changed

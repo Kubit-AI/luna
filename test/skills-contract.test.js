@@ -102,14 +102,14 @@ mustSay(INSPECT, '<memory-context>');
 mustSay(REPORT, 'memory(action="update"');
 mustSay(REPORT, 'git history');
 for (const file of [CONNECT, INTEGRATE]) mustSay(file, '[modeled:');
-for (const tool of ['import_dashboard', 'publish_component', 'explain_field', '`memory`', '`skill`']) mustSay(HELP, tool);
+for (const tool of ['`dashboard`', 'publish_component', 'explain_field', '`memory`', '`skill`']) mustSay(HELP, tool);
 mustSay(HELP, 'already filed in this conversation');
 mustSay(HELP, 'No secrets');
 // A BUG or QUESTION ticket carries the project's stack, read from its manifest, not from memory; never internal names.
 mustSay(HELP, 'Before the preview of a ticket, read the project');
 mustSay(HELP, 'never internal package names');
 mustSay(HELP, 'If the files cannot be read, leave the project lines out');
-for (const tool of ['explain_field', 'import_dashboard']) mustSay('skills/kubit/SKILL.md', tool);
+for (const tool of ['explain_field', '`dashboard`']) mustSay('skills/kubit/SKILL.md', tool);
 for (const file of [INTEGRATE, CONNECT]) mustSay(file, 'requestType: BUG');
 mustSay('skills/kubit-update/SKILL.md', 'kubit-blame-mapper');
 mustNotSay('agents/kubit-analyst.md', 'required analysis path');
