@@ -155,7 +155,8 @@ since the installed version, and runs the installer after confirmation.
 
 ### Also available through the Kubit MCP server
 No skill needed: ask for these in your own words.
-- `import_dashboard` — build a Kubit dashboard from reports you made.
+- `dashboard` — build a Kubit dashboard from reports you made, or add
+  reports to, remove them from or rename a Kubit dashboard that exists.
 - `publish_component` — publish a filter, measure, virtual event, binning or
   cohort for your workspace. Permanent; only when you ask for it.
 - `explain_field` — what a field means, or which field holds a value.
